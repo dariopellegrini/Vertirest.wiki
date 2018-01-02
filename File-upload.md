@@ -16,6 +16,7 @@ To get the image use this string format:
 <route>/uploads/<image>
 ```
 
+Image's name is contained in JSON response.
 ```http
 /weapons/uploads/bf3fdcfb-3a12-45dd-9fcf-9ac004cf5d54-ultima_weapon.png
 ```
