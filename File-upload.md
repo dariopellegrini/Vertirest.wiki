@@ -1,6 +1,6 @@
 File upload is supported for creation (POST) and update (PUT).
 The upload is done using multipart/form-data as Content-type in the header.
-The file will be saved in files-upload folder and returned as String in result JSON (it will a String in the model).
+The file will be saved in files-upload folder and returned as String in result JSON (it must be a String in the model).
 ```javascript
 {
     "name": "Ultima Weapon",
