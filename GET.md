@@ -1,5 +1,3 @@
-# GET
-
 ## Read all
 To read information from DB use a GET operation with the route. It will return a JSON with the list of the documents.
 ```http
