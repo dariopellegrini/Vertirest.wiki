@@ -3,7 +3,7 @@
   - [POST](https://github.com/dariopellegrini/Vertirest/wiki/POST)
   - [GET](https://github.com/dariopellegrini/Vertirest/wiki/GET)
   - [DELETE](https://github.com/dariopellegrini/Vertirest/wiki/DELETE)
-  - [UPDATE](https://github.com/dariopellegrini/Vertirest/wiki/UPDATE)
+  - [PUT](https://github.com/dariopellegrini/Vertirest/wiki/PUT)
 - [File upload](https://github.com/dariopellegrini/Vertirest/wiki/File-upload)
 - [User](https://github.com/dariopellegrini/Vertirest/wiki/User)
 - [Geographic coordinates](https://github.com/dariopellegrini/Vertirest/wiki/Geographic-coordinates)
