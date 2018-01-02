@@ -1,5 +1,3 @@
-# POST
-
 Create a document is simple as making a POST request with a JSON body.
 Having a model like this
 ```kotlin
