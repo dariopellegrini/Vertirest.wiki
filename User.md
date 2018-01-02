@@ -12,6 +12,7 @@ vertirest.configureUser(SampleUser::class.java)
 ```
 
 ## Routes
+### Signup
 For registration POST route (it is 'users' by default) is available that needs a JSON with router attributes. It will return user document and a token for further requests. The token is inside response header.
 ```http
 POST
@@ -25,7 +26,7 @@ It will need a JSON containing users attributes (username, password, ecc...). Pa
   "name": "Noctis"
 }
 ```
-
+### Login
 For login a POST route is available. It will return user document and a token for further requests. The token is inside response header.
 ```http
 POST
@@ -38,7 +39,7 @@ As body it needs a JSON with username and password.
   "password": "mypassword"
 }
 ```
-
+### Logout
 For logout a POST route is available.
 ```http
 POST
