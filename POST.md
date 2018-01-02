@@ -9,6 +9,7 @@ class SamplePerson(
 
 this is the request
 ```html
+POST
 /people
 ```
 ```javascript
