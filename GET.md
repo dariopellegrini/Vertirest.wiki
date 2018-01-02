@@ -21,5 +21,6 @@ GET
 ## Other operations
 MongoDB select, sort, limit, skip operation is supported using $select, $sort, $limit, $skip parameters.
 ```http
+GET
 /people?$select={"name":1}&$sort={"name":1}&$limit=2$skip=5
 ```
