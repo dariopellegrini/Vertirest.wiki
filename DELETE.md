@@ -11,7 +11,7 @@ DELETE
 ```
 ```javascript
 {
-    "name": "Noctis",
+   "name": "Noctis",
 }
 ```
 
