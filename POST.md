@@ -8,7 +8,7 @@ class SamplePerson(
 ```
 
 this is the request
-```html
+```http
 POST
 /people
 ```
