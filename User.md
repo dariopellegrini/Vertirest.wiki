@@ -1,4 +1,4 @@
-Vertirest supports signup, login and Facebook access for user.
+Vertirest supports signup, login and Facebook access.
 
 ## Initialization
 To access user functionalities a User model must be created. It must be a subclass of VertirestUser.
@@ -12,7 +12,7 @@ vertirest.configureUser(SampleUser::class.java)
 ```
 
 ## Routes
-For registration POST route is available that needs a JSON with router attributes. It will return user document and a token for further requests. The token is inside response header.
+For registration POST route (it is 'users' by default) is available that needs a JSON with router attributes. It will return user document and a token for further requests. The token is inside response header.
 ```http
 POST
 /users
@@ -69,7 +69,7 @@ This will activate another route.
 POST
 /users/facebook
 ```
-It needs a JSON with user Facebook token, user Facebook ID.
+It needs a JSON with additional user's Facebook token and user's Facebook ID.
 ```http
 {
   "email":"noctis@lucis.com",
