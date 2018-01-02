@@ -50,7 +50,7 @@ POST
 Login requests, if successful, will return a token in the header, than should be used for authenticated requests.
 A logout with a correct header will destroy this token.
 
-## Validator
+## Validators
 It's possible to implement username and password validators, overriding their implementations in the model class.
 ```kotlin
 override val usernameValidator: Boolean?
